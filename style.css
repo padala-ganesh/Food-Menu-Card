@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: white;
+    padding: 10px;
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+.navlogo img {
+    width: 60px;
+    height: 60px;
+}
+.items a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+
+.items a:hover{
+    color: rgba(95, 136, 13, 0.756);
+}
+.home {
+    background-image: url("https://img.freepik.com/free-photo/dark-surface-with-blank-space-fast-food-menu_23-2147684608.jpg?semt=ais_incoming&w=740&q=80");
+    height: 700px;
+    background-size: cover;
+    background-position: center;
+}
+.navitems {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 20px;
+}
+.content {
+    color: white;
+    text-align: start;
+    font-size: 55px;
+    font-weight: bold;
+}
+.why-title {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    margin-top: 50px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.navitems .items {
+    cursor: pointer;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+.items_why{
+    background-color: rgb(223, 245, 179);
+    height: 300px;
+    width: 430px;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.items_why:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.1);
+    transform: scale(1.1);
+}
+.why_img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.why-img{
+    width: 100px;
+    height: 100px;
+}
+.why_para {
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+    margin-top: 30px;
+    margin: 20px;
+    text-align: start;
+}
+.menu {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    margin-top: 50px;
+    color: #333;
+    margin-bottom: 30px;
+}
+.m_item{
+    background-color: rgb(223, 245, 179);
+    border-radius: 20px;
+    width: 320px;
+    height: 400px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.m_item:hover {
+    background-color: white;
+    color: black;
+    box-shadow: 3px 3px 20px rgba(0, 0, 0, 0.1);
+    transform: scale(1.1);
+}
+.m_item img {
+    width: 85%;
+    height: 250px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+.m_item h3 {
+    color: black;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.contact {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    margin-top: 50px;
+    color: #333;
+    margin-bottom: 30px;
+}
+.follow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.follow-img1:hover,.follow-img2:hover,.follow-img3:hover {
+    transform: scale(1.5);
+}
+.follow img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.logo-footer {
+    width: 120px;
+    height: 120px;
+    margin-top: 20px;
+}
+.footer {
+    background-color: rgb(223, 245, 179);
+    color: black;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    height: 400px
+}
+.footer p {
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: bold;
+}
